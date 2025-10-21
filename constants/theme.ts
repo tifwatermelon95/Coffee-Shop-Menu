@@ -5,13 +5,14 @@
 
 import { Platform } from 'react-native';
 
-const tintColorLight = '#0a7ea4';
-const tintColorDark = '#fff';
+const tintColorLight = '#8e57b0ff';
+const tintColorDark = '#c3e08dff';
 
 export const Colors = {
   light: {
     text: '#11181C',
     background: '#fff',
+    headerBackground: 'rgb(242,242,242)',
     tint: tintColorLight,
     icon: '#687076',
     tabIconDefault: '#687076',
@@ -20,11 +21,19 @@ export const Colors = {
   dark: {
     text: '#ECEDEE',
     background: '#151718',
+    headerBackground: 'rgb(1,1,1)',
     tint: tintColorDark,
     icon: '#9BA1A6',
     tabIconDefault: '#9BA1A6',
     tabIconSelected: tintColorDark,
   },
+  interesting: {
+    text: '#7f3fa0ff',
+    background: '#282C34',
+    headerBackground: '#20232A',
+    tint: '#61dafbff',
+    
+  }
 };
 
 export const Fonts = Platform.select({
